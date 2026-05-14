@@ -89,7 +89,7 @@ This project was developed as a Web Development course project using modern full
 ## 👨‍💻 Author
 
 **Tasmia Fatima**  
-BSCS Student – Air University
+BSCS Student – Affilated By Air University
 
 ---
 
